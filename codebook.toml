@@ -1,0 +1,1 @@
+ignore_paths = ["aoc-2026/src/day02/mod.rs"]
