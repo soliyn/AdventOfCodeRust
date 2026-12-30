@@ -14,7 +14,11 @@ fn day02() {
     let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("src/day02/input.txt");
     let input = fs::read_to_string(&path)
         .unwrap_or_else(|e| panic!("failed to read {}: {e}", path.display()));
+
     let result = day02::get_distance(input.trim());
+    println!("{result}");
+
+    let result = day02::get_rearranged_distance(input.trim());
     println!("{result}");
 }
 
